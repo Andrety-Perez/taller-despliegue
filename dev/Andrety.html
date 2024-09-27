@@ -21,9 +21,9 @@
      </nav>
     </header>
 
-    <section class="home">
+    <section id="Home" class="home">
        <div class="home-content">
-       <h1>hola!, Soy <span>Andrety</span></h1>
+       <!-- <h1>hola!, Soy <span>Andrety</span></h1>
        <h3 class="text-animation">Yo soy <span></span></h3>
        <p>
         desarrollador backend especializado tanto en aplicaciones de escritorio como en el desarrollo web. Tu enfoque principal es crear arquitecturas sólidas, optimizar la funcionalidad interna de aplicaciones y asegurar que todo fluya a la perfección detrás de escena. Trabajas con bases de datos, servidores y sistemas de lógica empresarial, garantizando que las aplicaciones sean estables, eficientes y seguras.
@@ -39,11 +39,50 @@ Tu experiencia abarca desde la creación de aplicaciones de escritorio robustas 
        <div class="btn-group">
         <a href="#contacto" class="btn">Contacto</a>
         <a href="#servicios" class="btn">Conocer más</a>
-       </div>
+       </div> -->
        </div>
        <div class="home-img">
-        <img src="../assest/0ec94efebfa3f729e6371f42a0b99b06.jpg" alt="Mi foto">
+       <!-- <img src="../assest/0ec94efebfa3f729e6371f42a0b99b06.jpg" alt="Mi foto"> --> 
        </div>
     </section>
+    
+    <section id="Servicios" class="servicios">
+        <h2>Servicios</h2>
+        <div class="servicio">
+            <h3>Desarrollo Backend</h3>
+            <p>Optimización y desarrollo de la lógica del servidor para aplicaciones web y de escritorio.</p>
+        </div>
+        <div class="servicio">
+            <h3>Integración de APIs</h3>
+            <p>Creación y consumo de APIs para conectar diferentes servicios y aplicaciones.</p>
+        </div>
+        <div class="servicio">
+            <h3>Optimización de Bases de Datos</h3>
+            <p>Mejora del rendimiento y gestión de bases de datos para una mejor eficiencia y estabilidad.</p>
+        </div>
+    </section>
+
+    <section id="Contacto" class="contacto">
+        <h2>Contacto</h2>
+        <!-- <form>: Agrupa los elementos del formulario y define cómo y dónde se envían los datos.
+             <label>: Describe y asocia una etiqueta con un campo de entrada.
+             <input>: Campo para que el usuario ingrese datos; tipo y atributos definen su comportamiento.
+             <textarea>: Área para texto de múltiples líneas.
+             <button>: Botón para enviar el formulario u otras acciones. -->
+        <form action="#" method="post"> <!-- Formulario para enviar datos, '# 'indica que no se envía a ninguna URL -->
+            <label for="name">Nombre:</label> <!-- Etiqueta para el campo de nombre -->
+            <input type="text" id="name" name="name" required> <!-- Campo de entrada de texto para el nombre, 'required' indica que es obligatorio -->
+            
+            <label for="email">Correo electrónico:</label> <!-- Etiqueta para el campo de correo electrónico -->
+            <input type="email" id="email" name="email" required>
+            
+            <label for="message">Mensaje:</label>
+            <textarea id="message" name="message" rows="4" required></textarea> <!-- Área de texto para el mensaje, 'rows="4"' define la altura visible del área de texto, 'required' indica que es obligatorio -->
+            
+            <button type="submit" class="btn">Enviar</button> <!-- Botón para enviar el formulario, 'type="submit"' envía el formulario cuando se hace clic -->
+        </form>
+    </section>
+
+    <script src="../js/Andrety.js"></script>
 </body>
 </html>

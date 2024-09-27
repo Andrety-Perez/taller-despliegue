@@ -261,3 +261,75 @@ span{
         width: calc(100% + 8px);
     } /* Mostrar */
 }
+
+.contacto, .servicios {
+    padding: 14rem 12%; /* Añade espacio interior en la parte superior e inferior, y 12% a los lados */
+    background-color: var(--second-bd-color); /* Establece el color de fondo de las secciones */
+    color: var(--text-color); /* Define el color del texto */
+    border-top: 2px solid var(--main-color); /* Añade una línea superior en color principal */
+}
+
+.contacto h2, .servicios h2 {
+    font-size: 3rem; /* Define el tamaño de fuente de los títulos */
+    margin-bottom: 2rem; /* Espacio debajo de los títulos */
+    text-align: center; /* Centra los títulos */
+}
+
+.contacto form {
+    display: flex; /* Usa Flexbox para alinear elementos dentro del formulario */
+    flex-direction: column; /* Organiza los elementos en una columna */
+    max-width: 600px; /* Limita el ancho máximo del formulario */
+    margin: 0 auto; /* Centra el formulario horizontalmente */
+}
+
+.contacto label {
+    margin: 0.5rem 0; /* Espacio vertical alrededor de las etiquetas */
+}
+
+.contacto input, .contacto textarea {
+    padding: 0.8rem; /* Espacio interior dentro de los campos de entrada y área de texto */
+    margin-bottom: 1rem; /* Espacio debajo de cada campo de entrada */
+    border: 1px solid var(--main-color); /* Bordes en color principal */
+    border-radius: 4px; /* Esquinas redondeadas en los campos */
+    background-color: var(--bg-color); /* Fondo de los campos de entrada */
+    color: var(--text-color); /* Color del texto dentro de los campos */
+}
+
+.contacto button {
+    background-color: var(--main-color); /* Fondo del botón en color principal */
+    color: var(--bg-color); /* Color del texto del botón */
+    border: none; /* Sin borde para el botón */
+    padding: 1rem; /* Espacio interior en el botón */
+    border-radius: 4px; /* Esquinas redondeadas en el botón */
+    cursor: pointer; /* Muestra un cursor de puntero cuando se pasa sobre el botón */
+    font-size: 1.6rem; /* Tamaño de fuente del texto del botón */
+}
+
+.contacto button:hover {
+    background-color: #d83e2e; /* Cambia el color de fondo del botón al pasar el ratón sobre él */
+}
+
+.servicios {
+    display: flex; /* Usa Flexbox para alinear elementos en la sección */
+    flex-direction: column; /* Organiza los elementos en una columna */
+    align-items: center; /* Centra los elementos horizontalmente */
+}
+
+.servicio {
+    background-color: var(--second-bd-color); /* Fondo de cada servicio */
+    border: 1px solid var(--main-color); /* Bordes en color principal */
+    border-radius: 8px; /* Esquinas redondeadas en los servicios */
+    padding: 2rem; /* Espacio interior dentro de cada servicio */
+    margin: 1rem; /* Espacio alrededor de cada servicio */
+    max-width: 500px; /* Limita el ancho máximo de cada servicio */
+    text-align: center; /* Centra el texto dentro de cada servicio */
+}
+
+.servicio h3 {
+    margin-bottom: 1rem; /* Espacio debajo del título del servicio */
+    font-size: 2rem; /* Tamaño de fuente del título del servicio */
+}
+
+.servicio p {
+    font-size: 1.4rem; /* Tamaño de fuente del texto del servicio */
+}
