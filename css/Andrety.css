@@ -10,10 +10,10 @@
 }
 
 :root{
---bg-color: #080808;
---second-bd-color: #131313;
---text-color: #ffffff;
---main-color: #f94d22;
+--bg-color: #ffffff;
+--second-bd-color: #ffffff;
+--text-color: #000000;
+--main-color: #0008fb;
 }
 
 html{
